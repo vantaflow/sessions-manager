@@ -45,7 +45,7 @@
     "workspace"
   ],
   "author": {
-    "name": "Vanta Flow",
+    "name": "vantaflow",
     "email": "76207730+vantaflow@users.noreply.github.com"
   },
   "license": "MIT",
@@ -67,7 +67,7 @@
   "build": {
     "appId": "com.sessions-manager.app",
     "productName": "Sessions Manager",
-    "copyright": "Vanta Flow",
+    "copyright": "vantaflow",
     "asar": false,
     "npmRebuild": false,
     "directories": {
@@ -133,7 +133,7 @@
         "AppImage",
         "deb"
       ],
-      "maintainer": "Vanta Flow <76207730+vantaflow@users.noreply.github.com>",
+      "maintainer": "vantaflow <76207730+vantaflow@users.noreply.github.com>",
       "icon": "build/icon.png",
       "category": "Development",
       "artifactName": "Sessions-Manager-${version}-${arch}.${ext}"
